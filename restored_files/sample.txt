@@ -1,0 +1,7 @@
+
+Welcome to CODSOFT Task 4!
+
+Project Name: Cloud Backup and Restore System
+
+This project performs file backup, ZIP compression,
+backup history management and file restoration.
